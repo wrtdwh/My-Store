@@ -11,6 +11,12 @@
       "iconURL": "https://wrtdwh.github.io/My-Store/icon.png",
       "versions": [
         {
+          "version": "2.2",
+          "buildVersion": "4",
+          "date": "2026-11-26",
+          "localizedDescription": "Fix fan tab details not updating according to current state."
+        },
+        {
           "version": "2.1",
           "buildVersion": "3",
           "date": "2026-11-13",
