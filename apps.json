@@ -14,7 +14,8 @@
           "version": "2.2",
           "buildVersion": "4",
           "date": "2026-11-26",
-          "localizedDescription": "Fix fan tab details not updating according to current state."
+          "localizedDescription": "Fix fan tab details not updating according to current state.",
+          "downloadURL": "https://github.com/wrtdwh/My-Store/releases/download/v2.2/Fan.Controller.ipa"
         },
         {
           "version": "2.1",
